@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node index.js --now)",
+      "Bash(node -e \"require\\(''dotenv''\\).config\\(\\); console.log\\(''KEY:'', process.env.ANTHROPIC_API_KEY ? ''found \\('' + process.env.ANTHROPIC_API_KEY.substring\\(0,10\\) + ''...\\)'' : ''MISSING''\\); console.log\\(''GMAIL_USER:'', process.env.GMAIL_USER || ''MISSING''\\);\")"
+    ]
+  }
+}

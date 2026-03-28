@@ -1,0 +1,10 @@
+# Credentials — never commit these
+.env
+
+# Runtime data files — managed by the app, not source control
+sent-stories.json
+pending-articles.json
+
+# Node
+node_modules/
+npm-debug.log*

@@ -1,0 +1,17 @@
+{
+  "name": "traveltalk-news-scout",
+  "version": "1.0.0",
+  "description": "Automated daily news scouting agent for Traveltalk magazine",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js --now"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^8.0.4"
+  }
+}
